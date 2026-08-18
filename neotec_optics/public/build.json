@@ -1,0 +1,4 @@
+{
+  "js/neotec_optics.min.js": ["public/js/index.js"],
+  "js/neotec_optics_print.min.js": ["public/js/print.js"]
+}
